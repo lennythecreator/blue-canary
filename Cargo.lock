@@ -29,6 +29,16 @@ dependencies = [
 ]
 
 [[package]]
+name = "bluetooth-proj"
+version = "0.1.0"
+dependencies = [
+ "btleplug",
+ "rand",
+ "tokio",
+ "uuid",
+]
+
+[[package]]
 name = "bluez-async"
 version = "0.8.2"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -55,16 +65,6 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "9676783265eadd6f11829982792c6f303f3854d014edfba384685dcf237dd062"
 dependencies = [
  "dbus",
-]
-
-[[package]]
-name = "bt"
-version = "0.1.0"
-dependencies = [
- "btleplug",
- "rand",
- "tokio",
- "uuid",
 ]
 
 [[package]]
